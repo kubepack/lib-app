@@ -534,8 +534,8 @@ github.com/keybase/go-keychain v0.0.1/go.mod h1:PdEILRW3i9D8JcdM+FmY6RwkHGnhHxXw
 github.com/kisielk/errcheck v1.1.0/go.mod h1:EZBBE59ingxPouuu3KfxchcWSUPOHkagtvWXihfKN4Q=
 github.com/kisielk/errcheck v1.5.0/go.mod h1:pFxgyoBC7bSaBwPgfKdkLd5X25qrDl4LWUI2bnpBCr8=
 github.com/kisielk/gotool v1.0.0/go.mod h1:XhKaO+MFFWcvkIS/tQcRk01m1F5IRFswLeQ+oQHNcck=
-github.com/klauspost/compress v1.20.2 h1:v5tiZvm1KGLyg5d5oXdXe3lsSPrbEUiKoXGia//I7Qo=
-github.com/klauspost/compress v1.20.2/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
+github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/klauspost/cpuid/v2 v2.2.7 h1:ZWSB3igEs+d0qvnxR/ZBzXVmxkgt8DdzP6m9pfuVLDM=
 github.com/klauspost/cpuid/v2 v2.2.7/go.mod h1:Lcz8mBdAVJIBVzewtcLocK12l3Y+JytZYpaMropDUws=
 github.com/konsorten/go-windows-terminal-sequences v1.0.1/go.mod h1:T0+1ngSBFLxvqU3pZ+m/2kptfBszLMUkC4ZK/EgS/cQ=
@@ -790,8 +790,8 @@ go.appscode.dev/alerts v0.2.1-0.20260811095631-791e5af59674 h1:zD3qTcb3tjUgP1cvv
 go.appscode.dev/alerts v0.2.1-0.20260811095631-791e5af59674/go.mod h1:oG1OnN2JTilTTqGAHv4CCoqnvT3u0J8c7YgNny0Rj7g=
 go.bytebuilders.dev/catalog v0.1.2-0.20261006105413-f96363d5bf8d h1:ia7rE0fSSp44bOHNXYiJ97KpssT+Bgwzzi+/FqFwQ80=
 go.bytebuilders.dev/catalog v0.1.2-0.20261006105413-f96363d5bf8d/go.mod h1:mPiLkGWB48GWjsL3mVIrasruKgWBFxmeNFzcAJOIp3U=
-go.bytebuilders.dev/installer v0.1.1-0.20261110213202-e52a7d8d8a07 h1:8rbylGFcKbtnH8m6OZ5AtaQHvnFQpvDF24XlQtDDSEg=
-go.bytebuilders.dev/installer v0.1.1-0.20261110213202-e52a7d8d8a07/go.mod h1:8qYyhZYvQoryguPqxKB7av4Bn/fHM7h+ZArJeq4OVoE=
+go.bytebuilders.dev/installer v0.1.1-0.20261122022241-2ecc4f5f08a2 h1:r5uAksC2leOAE2hLZH96rwCP7AY/ph+rL105Jn+lR08=
+go.bytebuilders.dev/installer v0.1.1-0.20261122022241-2ecc4f5f08a2/go.mod h1:sQHfz45lGlFrT7Nk43HOhC6xXm4CbjwXLBH5+VtSMRg=
 go.bytebuilders.dev/resource-model v0.4.1-0.20261104051707-a20a8ea03ba7 h1:7YtD+sB9yUaRJHfrCc1Ude0NksYzjYPmRAfd6rG+twg=
 go.bytebuilders.dev/resource-model v0.4.1-0.20261104051707-a20a8ea03ba7/go.mod h1:wGndjj3y+Yjh7+e8Wjc6joqzZCC16WZfKNx9adAFVkw=
 go.bytebuilders.dev/ui-wizards v0.40.0 h1:KpbJen5RAw8Lo8q9XgSluWlLxYVfu++aOL5lgcuxZyQ=
